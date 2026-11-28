@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: H,Inter Display Black,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,3,2,30,30,590,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:00.40,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}PLANNING{\c&HFFFFFF&\fscx100\fscy100} TO BUILD
+Dialogue: 0,0:00:00.40,0:00:00.52,H,,0,0,0,,PLANNING {\c&H00E6FF&\fscx112\fscy112}TO{\c&HFFFFFF&\fscx100\fscy100} BUILD
+Dialogue: 0,0:00:00.52,0:00:00.76,H,,0,0,0,,PLANNING TO {\c&H00E6FF&\fscx112\fscy112}BUILD{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.76,0:00:00.88,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}YOUR{\c&HFFFFFF&\fscx100\fscy100} HOUSE
+Dialogue: 0,0:00:00.88,0:00:01.62,H,,0,0,0,,YOUR {\c&H00E6FF&\fscx112\fscy112}HOUSE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.62,0:00:01.78,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}LOOK{\c&HFFFFFF&\fscx100\fscy100} AT THIS:
+Dialogue: 0,0:00:01.78,0:00:01.92,H,,0,0,0,,LOOK {\c&H00E6FF&\fscx112\fscy112}AT{\c&HFFFFFF&\fscx100\fscy100} THIS:
+Dialogue: 0,0:00:01.92,0:00:02.68,H,,0,0,0,,LOOK AT {\c&H00E6FF&\fscx112\fscy112}THIS:{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.68,0:00:03.28,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}100{\c&HFFFFFF&\fscx100\fscy100} HOUSE PLANS
+Dialogue: 0,0:00:03.28,0:00:03.54,H,,0,0,0,,100 {\c&H00E6FF&\fscx112\fscy112}HOUSE{\c&HFFFFFF&\fscx100\fscy100} PLANS
+Dialogue: 0,0:00:03.54,0:00:04.44,H,,0,0,0,,100 HOUSE {\c&H00E6FF&\fscx112\fscy112}PLANS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.44,0:00:05.10,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}BUNGALOWS{\c&HFFFFFF&\fscx100\fscy100} AND TWO-STORY
+Dialogue: 0,0:00:05.10,0:00:05.34,H,,0,0,0,,BUNGALOWS {\c&H00E6FF&\fscx112\fscy112}AND{\c&HFFFFFF&\fscx100\fscy100} TWO-STORY
+Dialogue: 0,0:00:05.34,0:00:05.84,H,,0,0,0,,BUNGALOWS AND {\c&H00E6FF&\fscx112\fscy112}TWO-STORY{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.84,0:00:06.46,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}HOUSES{\c&HFFFFFF&\fscx100\fscy100} WITH 3D
+Dialogue: 0,0:00:06.46,0:00:06.66,H,,0,0,0,,HOUSES {\c&H00E6FF&\fscx112\fscy112}WITH{\c&HFFFFFF&\fscx100\fscy100} 3D
+Dialogue: 0,0:00:06.66,0:00:07.08,H,,0,0,0,,HOUSES WITH {\c&H00E6FF&\fscx112\fscy112}3D{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.08,0:00:07.80,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}RENDERS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.80,0:00:08.06,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}FLOOR{\c&HFFFFFF&\fscx100\fscy100} PLANS
+Dialogue: 0,0:00:08.06,0:00:08.54,H,,0,0,0,,FLOOR {\c&H00E6FF&\fscx112\fscy112}PLANS{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.54,0:00:08.72,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}AND{\c&HFFFFFF&\fscx100\fscy100} A COST
+Dialogue: 0,0:00:08.72,0:00:08.86,H,,0,0,0,,AND {\c&H00E6FF&\fscx112\fscy112}A{\c&HFFFFFF&\fscx100\fscy100} COST
+Dialogue: 0,0:00:08.86,0:00:09.14,H,,0,0,0,,AND A {\c&H00E6FF&\fscx112\fscy112}COST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.14,0:00:10.06,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}CALCULATOR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.06,0:00:10.30,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}RIGHT{\c&HFFFFFF&\fscx100\fscy100} ON YOUR
+Dialogue: 0,0:00:10.30,0:00:10.42,H,,0,0,0,,RIGHT {\c&H00E6FF&\fscx112\fscy112}ON{\c&HFFFFFF&\fscx100\fscy100} YOUR
+Dialogue: 0,0:00:10.42,0:00:10.58,H,,0,0,0,,RIGHT ON {\c&H00E6FF&\fscx112\fscy112}YOUR{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.58,0:00:11.44,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}PHONE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.44,0:00:11.62,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}ALL{\c&HFFFFFF&\fscx100\fscy100} FOR JUST
+Dialogue: 0,0:00:11.62,0:00:11.78,H,,0,0,0,,ALL {\c&H00E6FF&\fscx112\fscy112}FOR{\c&HFFFFFF&\fscx100\fscy100} JUST
+Dialogue: 0,0:00:11.78,0:00:12.08,H,,0,0,0,,ALL FOR {\c&H00E6FF&\fscx112\fscy112}JUST{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.08,0:00:14.94,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}KES 8,892{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.94,0:00:15.12,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}TAP{\c&HFFFFFF&\fscx100\fscy100} THE LINK
+Dialogue: 0,0:00:15.12,0:00:15.20,H,,0,0,0,,TAP {\c&H00E6FF&\fscx112\fscy112}THE{\c&HFFFFFF&\fscx100\fscy100} LINK
+Dialogue: 0,0:00:15.20,0:00:15.38,H,,0,0,0,,TAP THE {\c&H00E6FF&\fscx112\fscy112}LINK{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.38,0:00:15.88,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}BELOW{\c&HFFFFFF&\fscx100\fscy100} AND CHOOSE
+Dialogue: 0,0:00:15.88,0:00:16.04,H,,0,0,0,,BELOW {\c&H00E6FF&\fscx112\fscy112}AND{\c&HFFFFFF&\fscx100\fscy100} CHOOSE
+Dialogue: 0,0:00:16.04,0:00:16.34,H,,0,0,0,,BELOW AND {\c&H00E6FF&\fscx112\fscy112}CHOOSE{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.34,0:00:16.98,H,,0,0,0,,{\c&H00E6FF&\fscx112\fscy112}YOURS{\c&HFFFFFF&\fscx100\fscy100}
