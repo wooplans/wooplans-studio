@@ -700,5 +700,304 @@
       "facebook",
       "youtube"
     ]
+  },
+  "S:V3-001-S1:-": {
+    "format": "S",
+    "plan": "V3-001-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca917e99918580426d3f6",
+    "quand": "2026-12-15T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-002-S1:-": {
+    "format": "S",
+    "plan": "V3-002-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca91d74e88b2bd131a85b",
+    "quand": "2026-12-19T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-003-S1:-": {
+    "format": "S",
+    "plan": "V3-003-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca921eb9540c6055b2ae3",
+    "quand": "2026-12-23T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-004-S1:-": {
+    "format": "S",
+    "plan": "V3-004-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca927b03b78343690c17d",
+    "quand": "2026-12-27T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-005-S1:-": {
+    "format": "S",
+    "plan": "V3-005-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca92eeb9540c6055b2b0a",
+    "quand": "2026-12-17T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-006-S1:-": {
+    "format": "S",
+    "plan": "V3-006-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca932b03b78343690c1c4",
+    "quand": "2026-12-30T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-007-S1:-": {
+    "format": "S",
+    "plan": "V3-007-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca938eb9540c6055b2b2c",
+    "quand": "2026-12-26T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-008-S1:-": {
+    "format": "S",
+    "plan": "V3-008-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca93deb9540c6055b2b4b",
+    "quand": "2026-12-20T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-009-S1:-": {
+    "format": "S",
+    "plan": "V3-009-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca942b03b78343690c201",
+    "quand": "2027-01-01T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-014-S1:-": {
+    "format": "S",
+    "plan": "V3-014-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca947b03b78343690c216",
+    "quand": "2026-12-16T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-015-S1:-": {
+    "format": "S",
+    "plan": "V3-015-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca94eb03b78343690c243",
+    "quand": "2026-12-25T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-017-S1:-": {
+    "format": "S",
+    "plan": "V3-017-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca954b03b78343690c268",
+    "quand": "2026-12-29T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-018-S1:-": {
+    "format": "S",
+    "plan": "V3-018-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca959b03b78343690c286",
+    "quand": "2027-01-03T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-021-S1:-": {
+    "format": "S",
+    "plan": "V3-021-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca95e74e88b2bd131a95a",
+    "quand": "2026-12-22T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-025-S1:-": {
+    "format": "S",
+    "plan": "V3-025-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca96374e88b2bd131a976",
+    "quand": "2027-01-04T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-026-S1:-": {
+    "format": "S",
+    "plan": "V3-026-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca96874e88b2bd131a99a",
+    "quand": "2026-12-18T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-027-S1:-": {
+    "format": "S",
+    "plan": "V3-027-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca96db03b78343690c2da",
+    "quand": "2026-12-21T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-028-S1:-": {
+    "format": "S",
+    "plan": "V3-028-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca97362d37591edd99e19",
+    "quand": "2026-12-31T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-029-S1:-": {
+    "format": "S",
+    "plan": "V3-029-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca97862d37591edd99e36",
+    "quand": "2026-12-14T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-030-S1:-": {
+    "format": "S",
+    "plan": "V3-030-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca97d62d37591edd99e55",
+    "quand": "2026-12-24T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-037-S2:-": {
+    "format": "S",
+    "plan": "V3-037-S2",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca982eb9540c6055b2c3c",
+    "quand": "2027-01-05T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-038-S1:-": {
+    "format": "S",
+    "plan": "V3-038-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca9870fe27495112ef345",
+    "quand": "2026-12-28T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
+  },
+  "S:V3-039-S1:-": {
+    "format": "S",
+    "plan": "V3-039-S1",
+    "angle": "",
+    "etat": "programme",
+    "post_id": "6b0ca98d0fe27495112ef371",
+    "quand": "2027-01-02T18:15:00",
+    "fuseau": "Africa/Douala",
+    "plateformes": [
+      "facebook",
+      "youtube"
+    ]
   }
 }
