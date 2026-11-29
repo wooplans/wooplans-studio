@@ -67,7 +67,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q -r requirements.txt && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q -r requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Rendus d'origine depuis R2 (${{ matrix.code }})
         if: matrix.new
         run: python tools/new_short.py "${{ matrix.code }}" "${MATRIX_JOB##*-S}"
