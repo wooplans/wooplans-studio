@@ -12,7 +12,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # Offre unique poussée (décision Tao, 10 oct. 2026)
 OFFER_URL = "https://wooplans.com/catalogue-premium"   # lien confirmé par Tao le 14 oct. (ancien : cpbook.wooplans.com/digital)
-OFFER_PRICE_FCFA = 39000
+OFFER_PRICE_FCFA = 29000      # prix actuel du catalogue (test décidé par Tao le 28 nov. 2026)
+OFFER_ANCHOR_FCFA = 39000     # ancien prix, barré sur la page de vente et cité dans les pubs
 OFFER_PROMISE = "50+ plans avec leurs vrais devis"
 PIXEL_ID = "1651374605332302"
 
